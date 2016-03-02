@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "02feade5_28f04046",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2016-03-02T21:48:02Z",
+      "side": 1,
+      "message": "Yeah, I was actually hoping that I could solve this problem by just not worrying about the platform in the Android.mk, but it sounds like that\u0027s still a little ways off.",
+      "parentUuid": "e211990a_28d5efff",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "02594de9_84aa7be0",
         "filename": "Android.mk",
         "patchSetId": 2
@@ -93,6 +111,24 @@
     },
     {
       "key": {
+        "uuid": "e27a7932_55bbc0a1",
+        "filename": "googletest/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2016-03-02T21:48:02Z",
+      "side": 1,
+      "message": "The gtest tests are a little bit more complicate thatn test_per_src. Some tests require multiple source files, and some don\u0027t use libgtest_main.",
+      "parentUuid": "e2b0b90b_258a5b09",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "02594de9_24794756",
         "filename": "googletest/run_tests.py",
         "patchSetId": 2
@@ -104,6 +140,24 @@
       "writtenOn": "2016-03-02T21:33:37Z",
       "side": 1,
       "message": "For the target, \u0027runtest gtest\u0027 should work, shouldn\u0027t it? (After updating the test definition from external/gtest to external/googletest) I\u0027m wondering if we should have a --host flag to runtest.",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a2e32149_848e92e8",
+        "filename": "googletest/run_tests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2016-03-02T21:48:02Z",
+      "side": 1,
+      "message": "I actually didn\u0027t know about runtest. That\u0027s handy.",
+      "parentUuid": "02594de9_24794756",
       "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
