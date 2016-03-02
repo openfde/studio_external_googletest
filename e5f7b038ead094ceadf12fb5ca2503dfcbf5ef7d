@@ -147,6 +147,24 @@
     },
     {
       "key": {
+        "uuid": "82ea9d1e_b8f81f92",
+        "filename": "googletest/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-03-02T22:13:31Z",
+      "side": 1,
+      "message": "(And the install paths change above is actually unrelated to gtest, this was just a convenient test subject)",
+      "parentUuid": "a2e32149_24d9866d",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "02594de9_24794756",
         "filename": "googletest/run_tests.py",
         "patchSetId": 2
