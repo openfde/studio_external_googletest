@@ -129,6 +129,24 @@
     },
     {
       "key": {
+        "uuid": "a2e32149_24d9866d",
+        "filename": "googletest/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-03-02T22:09:36Z",
+      "side": 1,
+      "message": "Yeah, I see that there are more variations now, so they won\u0027t collapse down to a single module anymore - the old external/gtest/test/Android.mk was more uniform.\n\n\nI was hoping to move the directories around to make things cleaner, and make gtest-options_test happy in both 32-bit and 64-bit. So instead of what we have currently:\n\n  out/host/linux-x86/bin/gtest_all_test_host\n\nWhich fails OutputFileHelpersTest.GetCurrentExecutableName\n\n\nJust switching to BUILD_HOST_NATIVE_TEST would switch us to:\n\n  out/host/linux-x86/bin/gtest_all_test32\n  out/host/linux-x86/bin/gtest_all_test64\n  out/host/linux-x86/bin/gtest_all_test -\u003e gtest_all_test64\n\nWhich is messier, and still doesn\u0027t make GetCurrentExecutableName happy if you explicitly run the 32 or 64 bit versions.\n\n\nI\u0027m trying to move make to install them more similarly to how we install them on the target: (Soong already does this)\n\n  out/host/linux-x86/nativetest/gtest/gtest_all_test\n  out/host/linux-x86/nativetest64/gtest/gtest_all_test",
+      "parentUuid": "e27a7932_55bbc0a1",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "02594de9_24794756",
         "filename": "googletest/run_tests.py",
         "patchSetId": 2
