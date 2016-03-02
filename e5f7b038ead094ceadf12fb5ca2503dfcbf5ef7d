@@ -1,0 +1,112 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e211990a_28d5efff",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-03-02T21:33:37Z",
+      "side": 1,
+      "message": ":-/ These build systems are moving farther and farther apart. I guess this solves itself when we move the platform build to the Android.bp",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "02594de9_84aa7be0",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-03-02T21:33:37Z",
+      "side": 1,
+      "message": "You should be able to skip this file entirely",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "82ea9d1e_b52f8866",
+        "filename": "googletest/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-03-02T21:33:37Z",
+      "side": 1,
+      "message": "If these build against windows, we may want to turn that on here (since there are users of gtest on windows). The current external/gtest tests just have a problem with setenv/getenv.",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e211990a_88cd237e",
+        "filename": "googletest/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-03-02T21:33:37Z",
+      "side": 1,
+      "message": "Do you also want to set LOCAL_RTTI_FLAG for the platform build system?",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 40
+      },
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e2b0b90b_258a5b09",
+        "filename": "googletest/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-03-02T21:33:37Z",
+      "side": 1,
+      "message": "I\u0027m working on moving this over to BUILD_NATIVE_TEST (to help move the host tests out of bin both here and generically), but it doesn\u0027t look like the ndk supports this. This is a precursor to backporting test_per_src from soong (at least enough so that we can install modules built via soong with make). That\u0027ll change the module definition even more. I guess that will just mean that we move the test definition within an ifdef NDK_ROOT else endif block until Soong arrives.",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "02594de9_24794756",
+        "filename": "googletest/run_tests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-03-02T21:33:37Z",
+      "side": 1,
+      "message": "For the target, \u0027runtest gtest\u0027 should work, shouldn\u0027t it? (After updating the test definition from external/gtest to external/googletest) I\u0027m wondering if we should have a --host flag to runtest.",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
