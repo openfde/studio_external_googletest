@@ -165,6 +165,24 @@
     },
     {
       "key": {
+        "uuid": "02594de9_daa4cad1",
+        "filename": "googletest/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2016-03-03T00:30:48Z",
+      "side": 1,
+      "message": "\u003e the old external/gtest/test/Android.mk was more uniform.\n\nThat\u0027s because the old one just ignored most of the tests :)",
+      "parentUuid": "a2e32149_24d9866d",
+      "revId": "e5f7b038ead094ceadf12fb5ca2503dfcbf5ef7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "02594de9_24794756",
         "filename": "googletest/run_tests.py",
         "patchSetId": 2
