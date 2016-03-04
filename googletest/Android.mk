@@ -82,6 +82,8 @@ define gtest-test-suite
     $(eval $(call gtest-unit-test,gtest_pred_impl_unittest,, \
         libgtest_main,$(1),$(2))) \
     $(eval $(call gtest-unit-test,gtest_premature_exit_test,,,$(1),$(2))) \
+    $(eval $(call gtest-unit-test,gtest-printers_test,, \
+        libgtest_main,$(1),$(2))) \
     $(eval $(call gtest-unit-test,gtest_prod_test,test/production.cc, \
         libgtest_main,$(1),$(2))) \
     $(eval $(call gtest-unit-test,gtest_repeat_test,,,$(1),$(2))) \
@@ -99,9 +101,6 @@ endef
 
 # Test is disabled because Android doesn't build gtest with exceptions.
 # $(eval $(call gtest-unit-test,gtest_throw_on_failure_ex_test,,,$(1),$(2)))
-
-# Test is disabled until https://github.com/google/googletest/pull/728 lands.
-# $(eval $(call gtest-unit-test,gtest-printers_test,,libgtest_main,$(1),$(2)))
 
 # If we're being invoked from ndk-build, we'll have NDK_ROOT defined.
 ifndef NDK_ROOT
