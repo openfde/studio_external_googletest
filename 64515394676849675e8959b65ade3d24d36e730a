@@ -1,0 +1,9 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+1: Aurimas Liutikas <aurimas@google.com>
+Code-Review+2: Stephen Hines <srhines@google.com>
+Verified+1: Chih-hung Hsieh <chh@google.com>
+Submitted-by: Chih-hung Hsieh <chh@google.com>
+Submitted-at: Wed, 28 Sep 2016 22:54:50 +0000
+Reviewed-on: https://android-review.googlesource.com/276889
+Project: platform/external/googletest
+Branch: refs/heads/master
