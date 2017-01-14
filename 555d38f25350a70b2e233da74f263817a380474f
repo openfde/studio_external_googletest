@@ -52,6 +52,24 @@
       "revId": "555d38f25350a70b2e233da74f263817a380474f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c3bbe9cf_d61635c4",
+        "filename": "googletest/src/gtest-port.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 962,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2017-01-14T02:29:53Z",
+      "side": 1,
+      "message": "If people write gtest for apps. Then their tests may break on \u003e\u003dO devices, because both /data/local/tmp and /sdcard are not accessible. the only place might by /data/data/app/cache (https://android.googlesource.com/platform/bionic/+/master/libc/bionic/tmpfile.cpp#102), which seems not easy to get. Maybe we should try current directory instead of /sdcard when TMPDIR fails. It makes everything I know works.",
+      "parentUuid": "c3bbe9cf_05a875c7",
+      "revId": "555d38f25350a70b2e233da74f263817a380474f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
