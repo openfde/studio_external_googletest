@@ -34,6 +34,24 @@
       "revId": "555d38f25350a70b2e233da74f263817a380474f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c3bbe9cf_05a875c7",
+        "filename": "googletest/src/gtest-port.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 962,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2017-01-14T00:23:30Z",
+      "side": 1,
+      "message": "it\u0027s not useful for the platform, but it\u0027s useful for people writing apps --- danalbert has to run his NDK tests on old devices, for example.",
+      "parentUuid": "c3bbe9cf_659131a6",
+      "revId": "555d38f25350a70b2e233da74f263817a380474f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
