@@ -16,6 +16,24 @@
       "revId": "555d38f25350a70b2e233da74f263817a380474f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c3bbe9cf_659131a6",
+        "filename": "googletest/src/gtest-port.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 962,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2017-01-14T00:21:45Z",
+      "side": 1,
+      "message": "No, apps can\u0027t access /data/local/tmp. yes, it seems a good idea to not break tests running on \u003cO devices (although I doubt whether they exist).",
+      "parentUuid": "c3bbe9cf_a51269cf",
+      "revId": "555d38f25350a70b2e233da74f263817a380474f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
