@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c3bbe9cf_a51269cf",
+        "filename": "googletest/src/gtest-port.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 962,
+      "author": {
+        "id": 1079148
+      },
+      "writtenOn": "2017-01-14T00:02:38Z",
+      "side": 1,
+      "message": "Aren\u0027t apps unable to access /data/local/tmp?\n\nMaybe try $TMPDIR, and then fallback to /sdcard?",
+      "revId": "555d38f25350a70b2e233da74f263817a380474f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
