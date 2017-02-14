@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3ba8aada_8f0a6011",
+        "filename": "googletest/src/gtest-port.cc",
+        "patchSetId": 7
+      },
+      "lineNbr": 967,
+      "author": {
+        "id": 1139853
+      },
+      "writtenOn": "2017-02-14T19:26:32Z",
+      "side": 1,
+      "message": "dynamically-sized arrays are a gnu extension.\nuse malloc for this.",
+      "range": {
+        "startLine": 967,
+        "startChar": 56,
+        "endLine": 967,
+        "endChar": 58
+      },
+      "revId": "47796d346d473410d692fd051c999ed9b89b5d02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
