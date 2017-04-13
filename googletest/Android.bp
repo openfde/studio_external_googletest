@@ -124,4 +124,48 @@ cc_library {
     export_include_dirs: ["include"],
 }
 
+cc_library {
+    name: "libgtest_isolated_main",
+    defaults: ["libgtest_defaults", "libgtest_host_defaults"],
+    host_supported: true,
+    export_include_dirs: ["include"],
+    cflags: ["-Wall", "-Werror"],
+
+    srcs: [
+        "src/gtest-all.cc",
+        "android/Isolate.cc",
+        "android/Main.cc",
+        "android/NanoTime.cc",
+        "android/Test.cc",
+        "android/Options.cc",
+    ],
+
+    target: {
+        windows: {
+            enabled: false,
+        },
+    },
+}
+
+cc_test {
+    name: "gtest_isolated_tests",
+    defaults: ["libgtest_defaults", "libgtest_host_defaults"],
+    isolated: true,
+    host_supported: true,
+    srcs: [
+      "android/tests/OptionsTest.cc",
+      "android/tests/SystemTests.cc",
+    ],
+    include_dirs: ["external/googletest/googletest/android"],
+    cflags: ["-Wall", "-Werror"],
+
+    static_libs: ["libgtest_isolated_main"],
+
+    target: {
+        windows: {
+            enabled: false,
+        },
+    },
+}
+
 // Tests are in the Android.mk. Run with external/googletest/run_tests.py.
