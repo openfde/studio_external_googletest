@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c421b172_54b1d55a",
+        "filename": "googletest/include/gtest/internal/custom/gtest.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2017-06-21T23:07:46Z",
+      "side": 1,
+      "message": "this is the most interesting bit. this seems to be an official mechanism for our existing hack, so i\u0027ve moved it out of TempDir itself and into here.",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 1
+      },
+      "revId": "ff9b10309a390a7d631edc7808e129237972245b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
