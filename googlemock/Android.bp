@@ -18,7 +18,11 @@ cc_defaults {
     local_include_dirs: ["include"],
     export_include_dirs: ["include"],
 
-    cflags: ["-Wno-missing-field-initializers", "-Wno-unused-parameter"],
+    cflags: [
+        "-Werror",
+        "-Wno-missing-field-initializers",
+        "-Wno-unused-parameter"
+    ],
 }
 
 cc_defaults {
