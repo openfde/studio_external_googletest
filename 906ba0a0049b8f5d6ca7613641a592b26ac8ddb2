@@ -1,0 +1,9 @@
+Verified+1: Dan Albert <danalbert@google.com>
+Autosubmit+1: Dan Albert <danalbert@google.com>
+Code-Review+2: Elliott Hughes <enh@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 12 Dec 2017 23:50:44 +0000
+Reviewed-on: https://android-review.googlesource.com/565712
+Project: platform/external/googletest
+Branch: refs/heads/master
