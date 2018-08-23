@@ -16,6 +16,24 @@
       "revId": "3971b1e06ed0ded9c2511ad2784c498371b32d03",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3594d6e4_e9838980",
+        "filename": "googletest/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2018-08-23T04:46:55Z",
+      "side": 1,
+      "message": "It\u0027s a static library, so we can\u0027t do that unless we\u0027re okay with also building every cc_test with exceptions (or at least linking exception support into every cc_test, even if they aren\u0027t enabled in the front end). We could also build two versions of gtest for the platform, but I think less is more when it comes to library variations...",
+      "parentUuid": "76c95e79_6ef2b0e0",
+      "revId": "3971b1e06ed0ded9c2511ad2784c498371b32d03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
