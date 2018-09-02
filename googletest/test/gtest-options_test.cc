@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (3971b1 Cleanup tests for googletest)
 // Copyright 2008, Google Inc.
 // All rights reserved.
 //
@@ -217,3 +218,5 @@ TEST_F(XmlOutputChangeDirTest, PreserveOriginalWorkingDirWithAbsolutePath) {
 }  // namespace
 }  // namespace internal
 }  // namespace testing
+=======
+>>>>>>> BRANCH (2fe3bd Merge pull request #1433 from dsacre/fix-clang-warnings)
