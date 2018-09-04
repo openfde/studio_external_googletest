@@ -46,6 +46,30 @@
       "revId": "84f311b1e8a0a334b5f1166806d7ed3032089bcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54b4c452_fe5cf034",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2018-09-04T18:31:35Z",
+      "side": 1,
+      "message": "But they didn\u0027t really release quickly enough. Last release was 2 years ago. I\u0027ll keep it at ToT for now.",
+      "parentUuid": "cc8b1e72_8f762a6c",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 0
+      },
+      "revId": "84f311b1e8a0a334b5f1166806d7ed3032089bcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
