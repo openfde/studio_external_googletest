@@ -70,6 +70,30 @@
       "revId": "84f311b1e8a0a334b5f1166806d7ed3032089bcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "94a576f2_6bb23067",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2018-09-04T18:37:59Z",
+      "side": 1,
+      "message": "(from gtest README.md:\n\n* Post 1.8.x - work to improve/cleanup/pay technical debt. When this work is completed there will be a 1.9.x tagged release\n* Post 1.9.x googletest will follow [Abseil Live at Head philosophy](https://abseil.io/about/philosophy)",
+      "parentUuid": "54b4c452_fe5cf034",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 0
+      },
+      "revId": "84f311b1e8a0a334b5f1166806d7ed3032089bcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
