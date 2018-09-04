@@ -22,6 +22,30 @@
       "revId": "84f311b1e8a0a334b5f1166806d7ed3032089bcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc8b1e72_8f762a6c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2018-09-04T18:29:30Z",
+      "side": 1,
+      "message": "googletest is really updated frequently. Now there\u0027s already 8 commits ahead of 1.8.1. If we stay at ToT, it will always be out of date.\n\nWhere did they say that they are not going to have release tags?",
+      "parentUuid": "54346748_98728139",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 0
+      },
+      "revId": "84f311b1e8a0a334b5f1166806d7ed3032089bcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
