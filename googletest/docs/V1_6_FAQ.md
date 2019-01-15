@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 
 
 If you cannot find the answer to your question here, and you have read
@@ -1036,3 +1037,5 @@ not enough information in your question):
   * the complete command line flags you give to your compiler,
   * the complete compiler error messages (if the question is about compilation),
   * the _actual_ code (ideally, a minimal but complete program) that has the problem you encounter.
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

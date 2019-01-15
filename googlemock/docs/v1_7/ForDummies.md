@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 
 
 (**Note:** If you get compiler errors that you don't understand, be sure to consult [Google Mock Doctor](http://code.google.com/p/googlemock/wiki/V1_7_FrequentlyAskedQuestions#How_am_I_supposed_to_make_sense_of_these_horrible_template_error).)
@@ -437,3 +438,5 @@ In Google Mock, if you are not interested in a method, just don't say anything a
 Congratulations! You've learned enough about Google Mock to start using it. Now, you might want to join the [googlemock](http://groups.google.com/group/googlemock) discussion group and actually write some tests using Google Mock - it will be fun. Hey, it may even be addictive - you've been warned.
 
 Then, if you feel like increasing your mock quotient, you should move on to the [CookBook](V1_7_CookBook.md). You can learn many advanced features of Google Mock there -- and advance your level of enjoyment and testing bliss.
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

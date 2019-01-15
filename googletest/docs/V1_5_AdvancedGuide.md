@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 
 
 Now that you have read [Primer](V1_5_Primer.md) and learned how to write tests
@@ -2094,3 +2095,5 @@ file as an example on how to compile your tests against them.
 Congratulations! You've now learned more advanced Google Test tools and are
 ready to tackle more complex testing tasks. If you want to dive even deeper, you
 can read the [FAQ](V1_5_FAQ.md).
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

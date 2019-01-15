@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 #!/usr/bin/env sh
 set -evx
 env | sort
@@ -13,3 +14,5 @@ cmake -Dgtest_build_samples=ON \
       ../../$GTEST_TARGET
 make
 CTEST_OUTPUT_ON_FAILURE=1 make test
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

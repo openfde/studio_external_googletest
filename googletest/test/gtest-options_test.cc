@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 // Copyright 2008, Google Inc.
 // All rights reserved.
 //
@@ -219,3 +220,5 @@ TEST_F(XmlOutputChangeDirTest, PreserveOriginalWorkingDirWithAbsolutePath) {
 }  // namespace
 }  // namespace internal
 }  // namespace testing
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

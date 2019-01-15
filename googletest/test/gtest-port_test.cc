@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 // Copyright 2008, Google Inc.
 // All rights reserved.
 //
@@ -1309,3 +1310,5 @@ TEST(WindowsTypesTest, CRITICAL_SECTIONIs_RTL_CRITICAL_SECTION) {
 
 }  // namespace internal
 }  // namespace testing
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

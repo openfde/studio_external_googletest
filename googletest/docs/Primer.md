@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 
 
 # Introduction: Why Google C++ Testing Framework? #
@@ -500,3 +501,5 @@ concurrently on other systems (e.g. Windows).  In most tests this is
 not an issue as usually the assertions are done in the main thread. If
 you want to help, you can volunteer to implement the necessary
 synchronization primitives in `gtest-port.h` for your platform.
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

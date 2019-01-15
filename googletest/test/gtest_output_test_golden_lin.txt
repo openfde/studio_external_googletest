@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 The non-test part of the code is expected to have 2 failures.
 
 gtest_output_test_.cc:#: Failure
@@ -741,3 +742,5 @@ Note: This is test shard 2 of 2.
 [----------] Global test environment tear-down
 [==========] 1 test from 1 test case ran.
 [  PASSED  ] 1 test.
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 // Copyright 2007, Google Inc.
 // All rights reserved.
 //
@@ -1635,3 +1636,5 @@ TEST(UniversalTersePrintTupleFieldsToStringsTestWithStd, PrintsTersely) {
 }  // namespace gtest_printers_test
 }  // namespace testing
 
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)

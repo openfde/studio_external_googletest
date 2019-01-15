@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (365b4d Fix detection of GTEST_HAS_CLONE for Android.)
 #!/usr/bin/env python
 #
 # Copyright 2006, Google Inc.
@@ -205,3 +206,5 @@ class GTestListTestsUnitTest(gtest_test_utils.TestCase):
 
 if __name__ == '__main__':
   gtest_test_utils.Main()
+=======
+>>>>>>> BRANCH (eb9225 Googletest export)
