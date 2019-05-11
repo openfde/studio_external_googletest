@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49a2b744_4ef4bbde",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-05-11T01:29:17Z",
+      "side": 0,
+      "message": "Dan, let me know if the NDK needs either this file or googlemock/Android.mk -- since there were no rules to build googlemock for the NDK, I assumed it wasn\u0027t necessary.",
+      "revId": "055b9e9c10a1f338c9bac14b40369d4022f62adc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

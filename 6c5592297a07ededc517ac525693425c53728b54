@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "be43da20_df06c38f",
+        "filename": "googletest/test/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-05-11T01:29:17Z",
+      "side": 1,
+      "message": "This is where ndk_available would be nice (b/121157555)",
+      "revId": "6c5592297a07ededc517ac525693425c53728b54",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
