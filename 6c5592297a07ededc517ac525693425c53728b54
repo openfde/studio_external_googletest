@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "058c5d14_a59a9c32",
+        "filename": "googlemock/test/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-05-14T21:37:13Z",
+      "side": 1,
+      "message": "Because they #include things that aren\u0027t in the exported includes, but that are in the src directories -- for example: https://android.googlesource.com/platform/external/googletest/+/055b9e9c10a1f338c9bac14b40369d4022f62adc/googlemock/test/gmock-internal-utils_test.cc#53",
+      "parentUuid": "ea189094_55cc76aa",
+      "revId": "6c5592297a07ededc517ac525693425c53728b54",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "be43da20_df06c38f",
         "filename": "googletest/test/Android.bp",
         "patchSetId": 1
