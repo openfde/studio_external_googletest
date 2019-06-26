@@ -37,9 +37,10 @@ cc_defaults {
 // libc++
 cc_library_static {
     name: "libgtest_ndk_c++",
+    host_supported: true,
     defaults: ["libgtest_defaults"],
     sdk_version: "9",
-    stl: "c++_static",
+    stl: "libc++",
     srcs: ["src/gtest-all.cc"],
 }
 
@@ -60,6 +61,20 @@ cc_library_static {
     native_bridge_supported: true,
     srcs: ["src/gtest-all.cc"],
     rtti: true,
+}
+
+cc_library_static {
+    name: "libgtest_on_ndk",
+    defaults: [
+        "libgtest_defaults",
+        "libgtest_host_defaults",
+    ],
+    host_supported: true,
+    vendor_available: true,
+    native_bridge_supported: true,
+    srcs: ["src/gtest-all.cc"],
+    rtti: true,
+    sdk_version: "current",
 }
 
 cc_library_static {
