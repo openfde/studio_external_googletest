@@ -16,6 +16,24 @@
       "revId": "c5c823f3d7b3ec65923d2ec8265ac844529d0296",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0e2e524_49403ab8",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1489207
+      },
+      "writtenOn": "2019-07-03T05:31:55Z",
+      "side": 1,
+      "message": "AFAICT, just making this a cc_library_headers will cause usages to fail to build because they\u0027re looking for a specific link mode, e.g.:\n\nerror: external/libbrillo/Android.bp:194:1: dependency \"libgtest_prod\" of \"libbrillo-stream\" missing variant:\n  arch:linux_glibc_x86_64, link:static, version:\navailable variants:\n  ...\n  arch:linux_glibc_x86, version:\n  arch:linux_glibc_x86_64, version:\n\nNot sure how tasks like this are handled in the Android multi-repo...",
+      "parentUuid": "f02e705f_32df17fb",
+      "revId": "c5c823f3d7b3ec65923d2ec8265ac844529d0296",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
