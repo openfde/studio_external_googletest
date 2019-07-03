@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f02e705f_32df17fb",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2019-07-03T05:21:04Z",
+      "side": 1,
+      "message": "yeah, why isn\u0027t this a header-only module?\n\n+dwillemsen",
+      "revId": "c5c823f3d7b3ec65923d2ec8265ac844529d0296",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
