@@ -1,0 +1,8 @@
+Code-Review+2: Elliott Hughes <enh@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Elliott Hughes <enh@google.com>
+Submitted-at: Thu, 09 Jan 2020 16:50:53 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/googletest/+/1203656
+Project: platform/external/googletest
+Branch: refs/heads/master
