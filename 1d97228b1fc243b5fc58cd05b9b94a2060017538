@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bfe1cf9c_e71517ae",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2020-01-22T00:46:49Z",
+      "side": 1,
+      "message": "Do you know the process for upstreaming this change or getting feedback from gtest team?",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 41
+      },
+      "revId": "1d97228b1fc243b5fc58cd05b9b94a2060017538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9bdd255f_eb816bda",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2020-01-22T00:46:49Z",
+      "side": 1,
+      "message": "also, I believe that it\u0027s simply against the naming convention. I\u0027m not sure if gtest xml output is actually malformed here or if VTS is not parsing it, but I\u0027ve never seen test names with \u0027\u003c\u0027. Happy to take a deeper look if you think it\u0027s necessary.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 14
+      },
+      "revId": "1d97228b1fc243b5fc58cd05b9b94a2060017538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
