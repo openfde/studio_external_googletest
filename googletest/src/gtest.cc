@@ -457,7 +457,7 @@ void InsertSyntheticTestCase(const std::string &name, CodeLocation location) {
       "binaries that intend to use them. (As opposed to, for example, being "
       "placed in a library that may be linked in to get other utilities.)";
 
-  std::string full_name = "UninstantiatedParamaterizedTestSuite<" + name + ">";
+  std::string full_name = "UninstantiatedParamaterizedTestSuite_" + name;
   RegisterTest(  //
       "GoogleTestVerification", full_name.c_str(),
       nullptr,  // No type parameter.
