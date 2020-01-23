@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "ed78e454_4e27405c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2020-01-23T19:19:38Z",
+      "side": 1,
+      "message": "nope, because VTS isn\u0027t compatible w/ TEST_MAPPING (and this infra will be deleted/unused as soon as we finish cutting over to the TEST_MAPPING infra anyway)",
+      "parentUuid": "8a6febdc_27712d4c",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 41
+      },
+      "revId": "1d97228b1fc243b5fc58cd05b9b94a2060017538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9bdd255f_eb816bda",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
