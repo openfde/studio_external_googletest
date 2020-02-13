@@ -92,6 +92,11 @@ cc_library {  // TODO: make this a cc_library_headers module
     recovery_available: true,
     vendor_available: true,
     export_include_dirs: ["include"],
+    apex_available: [
+        "//apex_available:platform",
+        "com.android.os.statsd",
+        "test_com.android.os.statsd",
+    ],
 }
 
 // Tests are in the Android.mk. Run with external/googletest/run_tests.py.
