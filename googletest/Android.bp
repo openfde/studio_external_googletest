@@ -15,7 +15,11 @@
 cc_defaults {
     name: "libgtest_defaults",
     export_include_dirs: ["include"],
-    cflags: ["-Wall", "-Werror", "-Wno-unused-private-field"],
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wno-unused-private-field",
+    ],
 }
 
 cc_defaults {
@@ -54,7 +58,10 @@ cc_library_static {
 // Platform and host libraries.
 cc_library_static {
     name: "libgtest",
-    defaults: ["libgtest_defaults", "libgtest_host_defaults"],
+    defaults: [
+        "libgtest_defaults",
+        "libgtest_host_defaults",
+    ],
     host_supported: true,
     vendor_available: true,
     native_bridge_supported: true,
@@ -64,7 +71,10 @@ cc_library_static {
 
 cc_library_static {
     name: "libgtest_main",
-    defaults: ["libgtest_defaults", "libgtest_host_defaults"],
+    defaults: [
+        "libgtest_defaults",
+        "libgtest_host_defaults",
+    ],
     host_supported: true,
     vendor_available: true,
     native_bridge_supported: true,
@@ -84,9 +94,12 @@ cc_library_host_static {
     defaults: ["libgtest_host_defaults"],
 }
 
-cc_library {  // TODO: make this a cc_library_headers module
+cc_library { // TODO: make this a cc_library_headers module
     name: "libgtest_prod",
-    defaults: ["libgtest_defaults", "libgtest_host_defaults"],
+    defaults: [
+        "libgtest_defaults",
+        "libgtest_host_defaults",
+    ],
     host_supported: true,
     native_bridge_supported: true,
     recovery_available: true,
@@ -96,6 +109,7 @@ cc_library {  // TODO: make this a cc_library_headers module
         "//apex_available:anyapex",
         "//apex_available:platform",
     ],
+    min_sdk_version: "29",
 }
 
 // Tests are in the Android.mk. Run with external/googletest/run_tests.py.
