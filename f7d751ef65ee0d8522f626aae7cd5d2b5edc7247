@@ -34,6 +34,24 @@
       "revId": "f7d751ef65ee0d8522f626aae7cd5d2b5edc7247",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed0fc108_ddb33622",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2020-09-22T21:15:58Z",
+      "side": 1,
+      "message": "We may not need this customization any more. I remember there was a change upstream, to use the right path for Android. Let me check whether that change is in Android tree.",
+      "parentUuid": "64ae66a8_d923ff35",
+      "revId": "f7d751ef65ee0d8522f626aae7cd5d2b5edc7247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
