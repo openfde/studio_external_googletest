@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "a56768e8_3e729223",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2020-09-22T21:31:12Z",
+      "side": 1,
+      "message": "The upstream version apparently doesn\u0027t do the access() check or fall back to the current directory.",
+      "parentUuid": "ed0fc108_ddb33622",
+      "revId": "f7d751ef65ee0d8522f626aae7cd5d2b5edc7247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d94653b9_38f85d71",
         "filename": "googletest/include/gtest/internal/custom/gtest.h",
         "patchSetId": 1
@@ -75,6 +93,30 @@
       "revId": "f7d751ef65ee0d8522f626aae7cd5d2b5edc7247",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e289c88_7f071659",
+        "filename": "googletest/include/gtest/internal/custom/gtest.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2020-09-22T21:31:12Z",
+      "side": 1,
+      "message": "Oops, fixed.",
+      "parentUuid": "d94653b9_38f85d71",
+      "range": {
+        "startLine": 37,
+        "startChar": 4,
+        "endLine": 37,
+        "endChar": 26
+      },
+      "revId": "f7d751ef65ee0d8522f626aae7cd5d2b5edc7247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
