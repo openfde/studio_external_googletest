@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3700217e_c77687d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-09-22T15:31:10Z",
+      "side": 1,
+      "message": "a change like this would need to go upstream, but isn\u0027t this the wrong change anyway? don\u0027t you just want to build the host tests with the right #define set instead?",
+      "revId": "f7d751ef65ee0d8522f626aae7cd5d2b5edc7247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
