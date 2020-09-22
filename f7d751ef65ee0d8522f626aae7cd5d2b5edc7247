@@ -16,6 +16,24 @@
       "revId": "f7d751ef65ee0d8522f626aae7cd5d2b5edc7247",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "64ae66a8_d923ff35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2020-09-22T17:16:03Z",
+      "side": 1,
+      "message": "1. This is a file specifically dedicated for downstream customization. It is empty upstream. See for yourself:\nhttps://github.com/google/googletest/blob/master/googletest/include/gtest/internal/custom/gtest.h\n2. I don\u0027t know what you mean by \"build the host tests with the right #define\". They already have the right defines. The problem is that this code incorrectly replaces the default implementation of testing::TempDir() on non-Android systems.",
+      "parentUuid": "3700217e_c77687d3",
+      "revId": "f7d751ef65ee0d8522f626aae7cd5d2b5edc7247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
