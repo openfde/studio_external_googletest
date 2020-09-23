@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "363d2158_5da4d81b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-09-23T16:28:09Z",
+      "side": 1,
+      "message": "ah, i didn\u0027t realize this was _that_ file. (i still wish they\u0027d chosen a more obvious name!)\n\nlgtm.",
+      "revId": "ee3fca52fa6409aacab73bf519633d21a3a3a738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
