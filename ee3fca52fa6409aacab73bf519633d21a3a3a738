@@ -1,0 +1,9 @@
+Code-Review+2: Haibo Huang <hhb@google.com>
+Code-Review+2: Elliott Hughes <enh@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-ayeaye@system.gserviceaccount.com>
+Submitted-by: Krzysztof Kosiński <krzysio@google.com>
+Submitted-at: Wed, 23 Sep 2020 20:24:50 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/googletest/+/1433122
+Project: platform/external/googletest
+Branch: refs/heads/master
