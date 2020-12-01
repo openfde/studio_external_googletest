@@ -9,11 +9,11 @@ third_party {
     type: GIT
     value: "https://github.com/google/googletest.git"
   }
-  version: "3005672db1d05f2378f642b61faa96f85498befe"
+  version: "b1fbd33c06cdb0024c67733c6fdec2009d17b384"
   license_type: NOTICE
   last_upgrade_date {
     year: 2020
-    month: 10
-    day: 28
+    month: 11
+    day: 30
   }
 }
