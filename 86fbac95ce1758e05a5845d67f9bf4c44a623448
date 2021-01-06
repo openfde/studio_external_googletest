@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8c4c50b_75e9fe1f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-01-06T20:32:22Z",
+      "side": 1,
+      "message": "legit Windows build failure:\n```\nIn file included from external/googletest/googlemock/src/gmock-all.cc:39:\nIn file included from external/googletest/googlemock/include/gmock/gmock.h:65:\nexternal/googletest/googlemock/include/gmock/gmock-nice-strict.h:135:7: error: unknown attribute \u0027empty_bases\u0027 ignored [-Werror,-Wunknown-attributes]\nclass GTEST_INTERNAL_EMPTY_BASE_CLASS NiceMock\n      ^\nexternal/googletest/googlemock/include/gmock/gmock-nice-strict.h:103:52: note: expanded from macro \u0027GTEST_INTERNAL_EMPTY_BASE_CLASS\u0027\n#define GTEST_INTERNAL_EMPTY_BASE_CLASS __declspec(empty_bases)\n                                                   ^\nexternal/googletest/googlemock/include/gmock/gmock-nice-strict.h:176:7: error: unknown attribute \u0027empty_bases\u0027 ignored [-Werror,-Wunknown-attributes]\nclass GTEST_INTERNAL_EMPTY_BASE_CLASS NaggyMock\n      ^\nexternal/googletest/googlemock/include/gmock/gmock-nice-strict.h:103:52: note: expanded from macro \u0027GTEST_INTERNAL_EMPTY_BASE_CLASS\u0027\n#define GTEST_INTERNAL_EMPTY_BASE_CLASS __declspec(empty_bases)\n                                                   ^\nexternal/googletest/googlemock/include/gmock/gmock-nice-strict.h:218:7: error: unknown attribute \u0027empty_bases\u0027 ignored [-Werror,-Wunknown-attributes]\nclass GTEST_INTERNAL_EMPTY_BASE_CLASS StrictMock\n      ^\nexternal/googletest/googlemock/include/gmock/gmock-nice-strict.h:103:52: note: expanded from macro \u0027GTEST_INTERNAL_EMPTY_BASE_CLASS\u0027\n#define GTEST_INTERNAL_EMPTY_BASE_CLASS __declspec(empty_bases)\n                                                   ^\n3 errors generated.\n\n```",
+      "revId": "86fbac95ce1758e05a5845d67f9bf4c44a623448",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
