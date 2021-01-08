@@ -52,6 +52,24 @@
       "parentUuid": "d5b31722_f4c35f8f",
       "revId": "86fbac95ce1758e05a5845d67f9bf4c44a623448",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a71eccea_5da1da05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2021-01-08T23:17:48Z",
+      "side": 1,
+      "message": "Sent a patch upstream: https://github.com/google/googletest/pull/3212\nI\u0027ll abandon here and try again next month. 😊",
+      "parentUuid": "92ca1a89_7be42d14",
+      "revId": "86fbac95ce1758e05a5845d67f9bf4c44a623448",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
