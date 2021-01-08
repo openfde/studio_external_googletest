@@ -34,6 +34,24 @@
       "parentUuid": "d8c4c50b_75e9fe1f",
       "revId": "86fbac95ce1758e05a5845d67f9bf4c44a623448",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92ca1a89_7be42d14",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2021-01-08T23:03:03Z",
+      "side": 1,
+      "message": "\"It is only supported when using the Microsoft C++ ABI.\" and we have \"-target x86_64-pc-windows-gnu\". Sigh...",
+      "parentUuid": "d5b31722_f4c35f8f",
+      "revId": "86fbac95ce1758e05a5845d67f9bf4c44a623448",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
