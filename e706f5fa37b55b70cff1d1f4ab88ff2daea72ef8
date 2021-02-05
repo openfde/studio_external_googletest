@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fa2c80f_400c650e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2021-02-05T23:02:49Z",
+      "side": 1,
+      "message": "+bbadour Upstream removed googletest/LICENSE and googlemock/LICENSE. That breaks the build. I added symlinks there but is this the right way to fix? Or maybe we should have a unified Android.bp at the root of the project?",
+      "revId": "e706f5fa37b55b70cff1d1f4ab88ff2daea72ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
