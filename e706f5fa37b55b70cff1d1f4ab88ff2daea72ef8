@@ -16,6 +16,24 @@
       "message": "+bbadour Upstream removed googletest/LICENSE and googlemock/LICENSE. That breaks the build. I added symlinks there but is this the right way to fix? Or maybe we should have a unified Android.bp at the root of the project?",
       "revId": "e706f5fa37b55b70cff1d1f4ab88ff2daea72ef8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7d726c3_eb619b05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2021-02-06T04:53:48Z",
+      "side": 1,
+      "message": "What references the NOTICE file? I saw the breakages, but I didn\u0027t see any place in the Android.bp that referred to it.",
+      "parentUuid": "6fa2c80f_400c650e",
+      "revId": "e706f5fa37b55b70cff1d1f4ab88ff2daea72ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
