@@ -34,6 +34,24 @@
       "parentUuid": "6fa2c80f_400c650e",
       "revId": "e706f5fa37b55b70cff1d1f4ab88ff2daea72ef8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7ae1cce_eea02b03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2021-02-08T23:40:29Z",
+      "side": 1,
+      "message": "I don\u0027t know and I can\u0027t find any reference from Android.bp neither... But adding symlinks did fix the issue...",
+      "parentUuid": "c7d726c3_eb619b05",
+      "revId": "e706f5fa37b55b70cff1d1f4ab88ff2daea72ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
