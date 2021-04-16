@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c108c1a_c4c1671f",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-04-16T04:40:42Z",
+      "side": 1,
+      "message": "Is there a plant to clean up the references to libgtest_prod?  If you send me CLs I can global approve them.",
+      "revId": "95d7e79b0536e6e1208c246000c0d95f28a3530b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
