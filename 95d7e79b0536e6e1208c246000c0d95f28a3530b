@@ -34,6 +34,24 @@
       "parentUuid": "3c108c1a_c4c1671f",
       "revId": "95d7e79b0536e6e1208c246000c0d95f28a3530b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59415ce9_7ebde3fb",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-19T23:41:40Z",
+      "side": 1,
+      "message": "We slowly change existing users of libgtest_prod (there are 17 now):\n\nhttps://cs.android.com/search?q\u003d%5Cblibgtest_prod%5Cb%20f:bp$\n\nto libgtest_prod_headers, then we can remove this.\n\nI can add visibility in a follow-up change to prevent new users",
+      "parentUuid": "99fb4aee_c5483f92",
+      "revId": "95d7e79b0536e6e1208c246000c0d95f28a3530b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
