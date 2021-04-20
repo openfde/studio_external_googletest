@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "756e0f84_4aba94c6",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-04-20T18:49:08Z",
+      "side": 1,
+      "message": "This one will be especially hard to clean up since it is so broad, I\u0027d suggest trying to remove it ASAP.",
+      "revId": "687bb342fb8660147f13732bb19250d9719e692f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
