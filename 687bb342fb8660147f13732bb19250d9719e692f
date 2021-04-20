@@ -16,6 +16,24 @@
       "message": "This one will be especially hard to clean up since it is so broad, I\u0027d suggest trying to remove it ASAP.",
       "revId": "687bb342fb8660147f13732bb19250d9719e692f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a7aedd4_8642ff13",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-20T18:50:28Z",
+      "side": 1,
+      "message": "I know, but it is better than nothing though.\n\nThere are currently 1 or 2 instances in /vendor using it, should be easy to clean up. But I\u0027ll have to merge this in AOSP, clean up in internal branches, then come back to delete this.",
+      "parentUuid": "756e0f84_4aba94c6",
+      "revId": "687bb342fb8660147f13732bb19250d9719e692f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
