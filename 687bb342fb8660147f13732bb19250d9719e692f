@@ -128,6 +128,24 @@
       "parentUuid": "756e0f84_4aba94c6",
       "revId": "687bb342fb8660147f13732bb19250d9719e692f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a667e4ac_7dc0ed8e",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-20T19:27:00Z",
+      "side": 1,
+      "message": "ag/14253479 is the internal CL",
+      "parentUuid": "7a7aedd4_8642ff13",
+      "revId": "687bb342fb8660147f13732bb19250d9719e692f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
