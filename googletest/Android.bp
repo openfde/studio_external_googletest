@@ -116,6 +116,30 @@ cc_defaults {
 cc_library {
     name: "libgtest_prod",
     defaults: ["libgtest_prod_defaults"],
+    visibility: [
+        // DO NOT ADD NEW PROJECTS. Use libgtest_prod_headers instead.
+        // TODO(b/185916167): When usage of libgtest_prod is cleaned up in a
+        //       project, remove from this list.
+        "//bootable/recovery/tests",
+        "//bootable/recovery/updater",
+        "//external/libbrillo",
+        "//external/libchrome",
+        "//frameworks/minikin/libs/minikin",
+        "//hardware/interfaces/rebootescrow/aidl/default",
+        "//packages/modules/DnsResolver",
+        "//packages/modules/StatsD/bin",
+        "//packages/services/Car:__subpackages__",
+        "//system/core/bootstat",
+        "//system/core/fastboot",
+        "//system/core/libstats/push_compat",
+        "//system/extras/libfec/test",
+        "//system/libziparchive",
+        "//system/tools/aidl",
+        "//system/update_engine",
+        "//test/sts:__subpackages__",
+        "//tools/security/fuzzing/system_fuzzers:__subpackages__",
+        "//vendor:__subpackages__",
+    ]
 }
 
 cc_library_headers {
