@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e12fc525_93759740",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-22T19:53:10Z",
+      "side": 1,
+      "message": "Raced with https://android-review.googlesource.com/c/platform/packages/modules/StatsD/+/1680135; they renamed the sub directory. I\u0027ll use __subpackages__ for now.",
+      "range": {
+        "startLine": 128,
+        "startChar": 0,
+        "endLine": 128,
+        "endChar": 52
+      },
+      "revId": "f5059e35d7e16557961070aaa57aae3bfc35ae9e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
