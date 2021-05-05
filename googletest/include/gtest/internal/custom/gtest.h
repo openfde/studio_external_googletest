@@ -31,9 +31,10 @@
 //
 // ** Custom implementation starts here **
 
-#ifndef GTEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
-#define GTEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
+#ifndef GOOGLETEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
+#define GOOGLETEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
 
+<<<<<<< HEAD   (8efe8d Remove libgtest_prod in favor of libgtest_prod_headers.)
 #if GTEST_OS_LINUX_ANDROID
 # define GTEST_CUSTOM_TEMPDIR_FUNCTION_ GetAndroidTempDir
 # include <unistd.h>
@@ -57,3 +58,6 @@ static inline std::string GetAndroidTempDir() {
 #endif //GTEST_OS_LINUX_ANDROID
 
 #endif  // GTEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
+=======
+#endif  // GOOGLETEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
+>>>>>>> BRANCH (f5e592 Googletest export)
