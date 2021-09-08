@@ -1,0 +1,17 @@
+cc_test {
+    name: "mysample",
+    srcs: ["sample6_unittest.cc"],
+
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+
+    test_suites: ["general-tests"],
+    host_supported: true,
+    // Do not mark as unit tests, to use as a validation in test mapping
+    // and test harness in some situations.
+    test_options: {
+        unit_test: false,
+    },
+}
