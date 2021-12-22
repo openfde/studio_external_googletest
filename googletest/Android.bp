@@ -111,6 +111,7 @@ cc_library_headers {
         "//apex_available:platform",
     ],
     min_sdk_version: "apex_inherit",
+    sdk_version: "current",
 }
 
 // Tests are in the Android.mk. Run with external/googletest/run_tests.py.
