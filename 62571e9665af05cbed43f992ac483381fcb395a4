@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1422c680_f33fbba5",
+        "filename": "googlemock/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-20T15:11:16Z",
+      "side": 1,
+      "message": "(move it down with vendor_available so i don\u0027t find myself asking \"why not vendor too?\")",
+      "revId": "62571e9665af05cbed43f992ac483381fcb395a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c01a369_c532b900",
+        "filename": "googlemock/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-20T15:11:16Z",
+      "side": 1,
+      "message": "here as well?",
+      "revId": "62571e9665af05cbed43f992ac483381fcb395a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
