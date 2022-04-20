@@ -79,6 +79,7 @@ cc_library_static {
 
 cc_library_static {
     name: "libgmock",
+    product_available: true,
     defaults: [
         "gmock_defaults",
         "gmock_flags",
