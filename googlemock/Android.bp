@@ -87,6 +87,7 @@ cc_library_static {
     rtti: true,
     static_libs: ["libgtest"],
     vendor_available: true,
+    product_available: true,
 }
 
 cc_library_static {
@@ -98,6 +99,7 @@ cc_library_static {
     srcs: ["src/gmock_main.cc"],
     static_libs: ["libgtest"],
     vendor_available: true,
+    product_available: true,
 }
 
 // Deprecated: use libgmock instead
