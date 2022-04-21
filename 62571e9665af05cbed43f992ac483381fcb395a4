@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5bb72f1c_60e0f89f",
+        "filename": "googlemock/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1076723
+      },
+      "writtenOn": "2022-04-21T18:38:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1422c680_f33fbba5",
+      "revId": "62571e9665af05cbed43f992ac483381fcb395a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c01a369_c532b900",
@@ -31,6 +49,24 @@
       "writtenOn": "2022-04-20T15:11:16Z",
       "side": 1,
       "message": "here as well?",
+      "revId": "62571e9665af05cbed43f992ac483381fcb395a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d1ee0e4_c55c7b46",
+        "filename": "googlemock/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1076723
+      },
+      "writtenOn": "2022-04-21T18:38:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c01a369_c532b900",
       "revId": "62571e9665af05cbed43f992ac483381fcb395a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
