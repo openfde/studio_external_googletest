@@ -198,3 +198,8 @@ cc_test(
     srcs = ["googletest/samples/sample10_unittest.cc"],
     deps = [":gtest"],
 )
+
+filegroup(
+    name = "googletest",
+    srcs = glob(["**"]),
+)
