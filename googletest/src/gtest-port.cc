@@ -1222,15 +1222,28 @@ std::string GetCapturedStderr() {
 
 size_t GetFileSize(FILE* file) {
   fseek(file, 0, SEEK_END);
-  return static_cast<size_t>(ftell(file));
+  auto size = ftell(file);
+  if (size < 0) {
+    Message msg;
+    msg << "WARNING: "
+        << "GetFileSize: " << strerror(errno);
+    printf("%s", msg.GetString().c_str());
+    fflush(stdout);
+    return 0;
+  }
+  return static_cast<size_t>(size);
 }
 
 std::string ReadEntireFile(FILE* file) {
   const size_t file_size = GetFileSize(file);
-  char* const buffer = new char[file_size];
-
   size_t bytes_last_read = 0;  // # of bytes read in the last fread()
   size_t bytes_read = 0;       // # of bytes read so far
+
+  if (0 == file_size) {
+    return "";
+  }
+
+  char* const buffer = new char[file_size];
 
   fseek(file, 0, SEEK_SET);
 
