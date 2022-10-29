@@ -34,6 +34,24 @@
       "parentUuid": "9d742e7d_10dbcdba",
       "revId": "38c86a0cc8d822508c6afd322514f50b36413b97",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2fda367_50eee651",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-10-29T14:51:53Z",
+      "side": 1,
+      "message": "this isn\u0027t a good fix. it doesn\u0027t make the code more robust, and actually just makes a nice clear failure into a more subtle one (i\u0027ll leave it as an exercise for you to work out what the worse bug is in your patch!).\n\neven if this was a good fix, though, for any external/ project, changes should go upstream first, and then we\u0027d just merge from upstream.",
+      "parentUuid": "61c6266e_cbc163e1",
+      "revId": "38c86a0cc8d822508c6afd322514f50b36413b97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
