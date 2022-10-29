@@ -16,6 +16,24 @@
       "message": "why is ftell() failing? how are you hitting this?",
       "revId": "38c86a0cc8d822508c6afd322514f50b36413b97",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61c6266e_cbc163e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1973346
+      },
+      "writtenOn": "2022-10-29T05:23:03Z",
+      "side": 1,
+      "message": "it is static code analysis tools report a potential problem that use negative value cast to size_t type to allocate memory.So I want to add error check to imporve robustness",
+      "parentUuid": "9d742e7d_10dbcdba",
+      "revId": "38c86a0cc8d822508c6afd322514f50b36413b97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
