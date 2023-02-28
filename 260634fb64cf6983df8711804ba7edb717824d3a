@@ -22,6 +22,24 @@
       },
       "revId": "260634fb64cf6983df8711804ba7edb717824d3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64c81eb9_1d40533d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2023-02-28T16:56:21Z",
+      "side": 1,
+      "message": "LOG(FATAL) and CHECK() are common explicitly crashing functions and they eventually hit the logging path, so they are affected by the issue that I\u0027m trying to fix here.\n\nIt looks like adding the explicit liblog dependency would require extensive build system changes, so I will try a dlopen-based solution.",
+      "tag": "mailMessageId\u003d\u003cCALypAAAhq0pxiJs6K8tiPsHmotENGCXL9eCbEgpcybK2xA4naA@mail.gmail.com\u003e",
+      "revId": "260634fb64cf6983df8711804ba7edb717824d3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
