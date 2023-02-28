@@ -35,13 +35,23 @@
 #define GOOGLETEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
 
 #if GTEST_OS_LINUX_ANDROID
-# define GTEST_CUSTOM_TEMPDIR_FUNCTION_ GetAndroidTempDir
-# include <unistd.h>
+#include <android/log.h>
+#include <unistd.h>
+
+#include <iostream>
+
+#define GTEST_CUSTOM_TEMPDIR_FUNCTION_ GetAndroidTempDir
+#define GTEST_CUSTOM_INIT_GOOGLE_TEST_FUNCTION_(argc, argv) \
+  internal::InitGoogleTestImpl(argc, argv);                 \
+  SetAndroidTestLogger()
+
 static inline std::string GetAndroidTempDir() {
   // Android doesn't have /tmp, and /sdcard is no longer accessible from
   // an app context starting from Android O. On Android, /data/local/tmp
   // is usually used as the temporary directory, so try that first...
-  if (access("/data/local/tmp", R_OK | W_OK | X_OK) == 0) return "/data/local/tmp/";
+  if (access("/data/local/tmp", R_OK | W_OK | X_OK) == 0) {
+    return "/data/local/tmp/";
+  }
 
   // Processes running in an app context can't write to /data/local/tmp,
   // so fall back to the current directory...
@@ -54,6 +64,23 @@ static inline std::string GetAndroidTempDir() {
   }
   return result;
 }
-#endif //GTEST_OS_LINUX_ANDROID
+
+static inline void SetAndroidTestLogger() {
+  // By default, Android log messages are only written to the log buffer, where
+  // GTest cannot see them. This breaks death tests, which need to check the
+  // crash message to ensure that the process died for the expected reason.
+  // To fix this, send log messages to both logd and stderr if we are in a death
+  // test child process.
+  if (__builtin_available(android 30, *)) {
+    __android_log_set_logger(
+        [](const struct __android_log_message* log_message) {
+          __android_log_logd_logger(log_message);
+          if (::testing::internal::InDeathTestChild()) {
+            __android_log_stderr_logger(log_message);
+          }
+        });
+  }
+}
+#endif  // GTEST_OS_LINUX_ANDROID
 
 #endif  // GOOGLETEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
