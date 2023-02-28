@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "0e5d8e9d_de624888",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2023-02-28T22:17:06Z",
+      "side": 1,
+      "message": "(continued in the other thread)",
+      "parentUuid": "d62abdc9_d3ad5d39",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 50
+      },
+      "revId": "260634fb64cf6983df8711804ba7edb717824d3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "64c81eb9_1d40533d",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
@@ -92,6 +116,24 @@
       "side": 1,
       "message": "huh, but https://source.corp.google.com/android/system/testing/gtest_extras/IsolateMain.cpp _doesn\u0027t_ do this... should it be moved there, as a more central \"home for android-specific test running stuff\"?",
       "parentUuid": "c9ca6144_ead331a5",
+      "revId": "260634fb64cf6983df8711804ba7edb717824d3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d62f9dd_2dc6289b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2023-02-28T22:17:06Z",
+      "side": 1,
+      "message": "I am not familiar with the \u0027isolated\u0027 stuff, but it looks like it\u0027s for some special purpose, for example it disables sharding.\nhttps://cs.android.com/android/platform/superproject/+/master:build/soong/cc/test.go;l\u003d451;drc\u003d4ed95e263fa738ca4eda663ab8e1d9871397a8e6\n\nThe documentation says that the \u0027isolated\u0027 attribute is enabled default only on Windows:\nhttps://cs.android.com/android/platform/superproject/+/master:build/soong/cc/test.go;l\u003d35;drc\u003d4ed95e263fa738ca4eda663ab8e1d9871397a8e6\n\nAs far as I can tell, very few tests currently set the \u0027isolated\u0027 attribute, so this wouldn\u0027t have the desired effect of making device death tests \u0027just work\u0027 without setting any special attributes or providing a custom main().",
+      "parentUuid": "12e7237e_5da81ef0",
       "revId": "260634fb64cf6983df8711804ba7edb717824d3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
