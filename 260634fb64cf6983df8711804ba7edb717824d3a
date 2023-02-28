@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d62abdc9_d3ad5d39",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-02-28T16:33:42Z",
+      "side": 1,
+      "message": "this seems like the actual bug. people should be dying by calling one of more intention-revealing \"i\u0027m crashing\" functions. that will (a) fix this, but also (b) ensure that _crash dumps_ can highlight the abort message. (which works better for pitot and bugs and so on.)\n\nthis seems like it would encourage even _new_ code to follow bad practices.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 50
+      },
+      "revId": "260634fb64cf6983df8711804ba7edb717824d3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
