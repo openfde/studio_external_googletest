@@ -25,6 +25,11 @@ cc_defaults {
     name: "libgtest_defaults",
     export_include_dirs: ["include"],
     cflags: ["-Wall", "-Werror", "-Wno-unused-private-field"],
+    target: {
+        android: {
+            shared_libs: ["libbase"],
+        },
+    },
 }
 
 cc_defaults {
