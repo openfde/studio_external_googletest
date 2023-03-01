@@ -16,6 +16,24 @@
       "message": "is this right? (is this even needed? all tests already need a liblog dependency, don\u0027t they? or is that just with the custom android runner?)",
       "revId": "d4ea7cb52abfc4120a14d449d95e51475adb770c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "787213b9_4b3a85b2",
+        "filename": "googletest/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2023-03-01T23:12:10Z",
+      "side": 1,
+      "message": "Oh, right, this is not needed anymore - I forgot to revert the Android.bp change when I switched to the dlopen solution.\n\nSome tests don\u0027t have an explicit liblog dependency and they fail to link if I directly use the header.",
+      "parentUuid": "845680e6_a15d1759",
+      "revId": "d4ea7cb52abfc4120a14d449d95e51475adb770c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
