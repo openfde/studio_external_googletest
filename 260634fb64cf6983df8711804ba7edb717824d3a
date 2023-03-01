@@ -136,6 +136,24 @@
       "parentUuid": "12e7237e_5da81ef0",
       "revId": "260634fb64cf6983df8711804ba7edb717824d3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "888c85ef_335a10b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2023-03-01T01:22:09Z",
+      "side": 1,
+      "message": "Looks like the dlopen-based solution works and I\u0027ve confirmed that it fixes the problem. The test `libg3a.coordinator.parser_test` on cheetah-userdebug currently fails on device due to the death message issue, but not longer fails when I cherrypick this CL.",
+      "parentUuid": "7d62f9dd_2dc6289b",
+      "revId": "260634fb64cf6983df8711804ba7edb717824d3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
