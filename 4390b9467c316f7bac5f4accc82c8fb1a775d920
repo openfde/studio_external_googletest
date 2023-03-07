@@ -88,6 +88,24 @@
       "parentUuid": "cdb4b895_3d6756c6",
       "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea9411bd_ab966d8f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2023-03-07T21:30:04Z",
+      "side": 1,
+      "message": "All the stacks are in the test logcat contained in the above link. No line numbers, but this seems to point fairly clearly at the code in here that\u0027s being reverted.\n\nNo line number info, unfortunately. Maybe you can get that with a debug binary that includes symbols? I\u0027ve no idea, actually.\n\n```\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : Build fingerprint: \u0027google/raven/raven:VanillaIceCream/MASTER/9702807:userdebug/dev-keys\u0027\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : Revision: \u0027MP1.0\u0027\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : ABI: \u0027arm64\u0027\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : Timestamp: 2023-03-07 17:56:24.439492790+0000\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : Process uptime: 1s\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : Cmdline: /data/local/tmp/VtsAidlKeyMintTargetTest/arm64/VtsAidlKeyMintTargetTest --gtest_print_time --gtest_flagfile\u003d/data/local/tmp/flagfile2539008519924107655.txt\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : pid: 19757, tid: 19757, name: VtsAidlKeyMintT  \u003e\u003e\u003e /data/local/tmp/VtsAidlKeyMintTargetTest/arm64/VtsAidlKeyMintTargetTest \u003c\u003c\u003c\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : uid: 0\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)\n03-07 17:56:24.480  root 19760 19760 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------\n03-07 17:56:24.480  root 19760 19760 F DEBUG   :     x0  0000000000000000  x1  0000000000004d2d  x2  0000000000000006  x3  0000007ffc4af510\n03-07 17:56:24.480  root 19760 19760 F DEBUG   :     x4  8073746465727200  x5  8073746465727200  x6  8073746465727200  x7  00726567676f6c5f\n03-07 17:56:24.480  root 19760 19760 F DEBUG   :     x8  00000000000000f0  x9  0000006fe6054e58  x10 0000000000000001  x11 0000006fe609ddb0\n03-07 17:56:24.480  root 19760 19760 F DEBUG   :     x12 0000006febde18f8  x13 6ec7f9decc948d21  x14 ffffffffffffffff  x15 000000004942fe06\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :     x16 0000006fe610bcf8  x17 0000006fe60e72e0  x18 0000006feb94a000  x19 0000000000004d2d\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :     x20 0000000000004d2d  x21 00000000ffffffff  x22 0000007ffc4af738  x23 0000000000000000\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :     x24 0000000000000000  x25 0000000000000000  x26 0000000000000000  x27 0000000000000000\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :     x28 0000000000000000  x29 0000007ffc4af590\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :     lr  0000006fe608e378  sp  0000007ffc4af4f0  pc  0000006fe608e3a4  pst 0000000000001000\n03-07 17:56:24.481  root 19760 19760 F DEBUG   : backtrace:\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :       #00 pc 000000000005b3a4  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 895f1bc423fb68c8a86df36df77436c2)\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :       #01 pc 000000000027a928  /data/local/tmp/VtsAidlKeyMintTargetTest/arm64/VtsAidlKeyMintTargetTest (SetAndroidTestLogger()+424) (BuildId: 5131c7bee762ce3f43b0e0feffc49cd7)\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :       #02 pc 0000000000219bf8  /data/local/tmp/VtsAidlKeyMintTargetTest/arm64/VtsAidlKeyMintTargetTest (main.cfi+264) (BuildId: 5131c7bee762ce3f43b0e0feffc49cd7)\n03-07 17:56:24.481  root 19760 19760 F DEBUG   :       #03 pc 0000000000053a48  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+104) (BuildId: 895f1bc423fb68c8a86df36df77436c2)\n```",
+      "parentUuid": "9bcce9c9_6dad6b74",
+      "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
