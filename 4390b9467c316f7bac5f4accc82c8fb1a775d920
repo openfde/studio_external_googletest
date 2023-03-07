@@ -34,6 +34,24 @@
       "parentUuid": "f415eb29_3c2a0fd2",
       "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4e27fc3_559e3814",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2023-03-07T20:17:38Z",
+      "side": 1,
+      "message": "Specifically, `VtsAidlKeyMintTargetTest` aborts:\n```\n#00 pc 000000000006071d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+205) (BuildId: e4419ff77206541bd8039349dfd20e3b)                             \n#01 pc 000000000028bf52  /data/VtsAidlKeyMintTargetTest (SetAndroidTestLogger()+354) (BuildId: 0853a09034f5c871d3b4e3ab22c1c575)                            \n#02 pc 00000000002241e9  /data/VtsAidlKeyMintTargetTest (main.cfi+313) (BuildId: 0853a09034f5c871d3b4e3ab22c1c575)                                          \n#03 pc 0000000000051c68  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+88) (BuildId: e4419ff77206541bd8039349dfd20e3b)   \n```",
+      "parentUuid": "e6d04e70_e11a5188",
+      "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
