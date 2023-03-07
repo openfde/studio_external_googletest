@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f415eb29_3c2a0fd2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-03-07T18:15:45Z",
+      "side": 1,
+      "message": "that\u0027s not a build breakage.\n\nwhat\u0027s the actual problem here? bug?",
+      "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
