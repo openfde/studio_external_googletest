@@ -70,6 +70,24 @@
       "parentUuid": "e4e27fc3_559e3814",
       "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9bcce9c9_6dad6b74",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2023-03-07T21:08:26Z",
+      "side": 1,
+      "message": "It\u0027s a test failure, not a build break\n\nCan you provide a symbolized crash stack? I can\u0027t tell what is actually crashing.",
+      "parentUuid": "cdb4b895_3d6756c6",
+      "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
