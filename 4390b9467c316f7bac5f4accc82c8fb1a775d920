@@ -16,6 +16,24 @@
       "message": "that\u0027s not a build breakage.\n\nwhat\u0027s the actual problem here? bug?",
       "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6d04e70_e11a5188",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2023-03-07T20:14:01Z",
+      "side": 1,
+      "message": "Speaking for myself, I cannot run my VTS tests on Cuttlefish without this revert. I get an abort in `SetAndroidTestLogger` every time I try to run my test application.",
+      "parentUuid": "f415eb29_3c2a0fd2",
+      "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
