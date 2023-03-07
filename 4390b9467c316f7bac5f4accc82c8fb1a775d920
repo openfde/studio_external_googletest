@@ -52,6 +52,24 @@
       "parentUuid": "e6d04e70_e11a5188",
       "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cdb4b895_3d6756c6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2023-03-07T20:21:59Z",
+      "side": 1,
+      "message": "https://android-build.googleplex.com/builds/tests/view?testResultId\u003dTR28228536113188456\u0026invocationId\u003dI57100010138043842\n\nThis indicates that we\u0027re getting an abort in test automation as well... This looks like a build break to me.",
+      "parentUuid": "e4e27fc3_559e3814",
+      "revId": "4390b9467c316f7bac5f4accc82c8fb1a775d920",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
