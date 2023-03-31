@@ -49,6 +49,8 @@ cc_library_static {
     defaults: ["libgtest_defaults"],
     sdk_version: "9",
     stl: "c++_static",
+    // _FILE_OFFSET_BITS=64 is not fully available for NDK versions below 24
+    cflags: ["-U_FILE_OFFSET_BITS"],
     srcs: ["src/gtest-all.cc"],
 }
 
@@ -57,6 +59,8 @@ cc_library_static {
     defaults: ["libgtest_defaults"],
     sdk_version: "9",
     stl: "c++_static",
+    // _FILE_OFFSET_BITS=64 is not fully available for NDK versions below 24
+    cflags: ["-U_FILE_OFFSET_BITS"],
     srcs: ["src/gtest_main.cc"],
 }
 
