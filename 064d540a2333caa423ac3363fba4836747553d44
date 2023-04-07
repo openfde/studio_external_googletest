@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0efca19d_42870e37",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1904360
+      },
+      "writtenOn": "2023-04-07T18:04:19Z",
+      "side": 1,
+      "message": "Updating googletest to get a few new features: GTEST_FLAG_GET and testing::Conditional.",
+      "revId": "064d540a2333caa423ac3363fba4836747553d44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
