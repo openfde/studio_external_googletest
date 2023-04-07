@@ -24,7 +24,7 @@ package {
 cc_defaults {
     name: "libgtest_defaults",
     export_include_dirs: ["include"],
-    cflags: ["-Wall", "-Werror", "-Wno-unused-private-field"],
+    cflags: ["-Wall", "-Werror", "-Wno-unused-private-field", "-Wno-float-equal"],
 }
 
 cc_defaults {
