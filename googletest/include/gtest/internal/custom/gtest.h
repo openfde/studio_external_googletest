@@ -34,6 +34,11 @@
 #ifndef GOOGLETEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
 #define GOOGLETEST_INCLUDE_GTEST_INTERNAL_CUSTOM_GTEST_H_
 
+// TODO: b/302409123 - <iomanip> was previously included by GTest internal
+// headers, but was recently removed. Temporarily add it here to unblock
+// upgrades.
+#include <iomanip>
+
 #if GTEST_OS_LINUX_ANDROID
 # define GTEST_CUSTOM_TEMPDIR_FUNCTION_ GetAndroidTempDir
 # include <unistd.h>
