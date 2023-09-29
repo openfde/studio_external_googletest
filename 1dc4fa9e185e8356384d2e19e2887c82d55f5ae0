@@ -16,6 +16,24 @@
       "message": "sadafebrahimi: have we tried a full googletest update recently?\n\nrprichard: i\u0027m assuming this isn\u0027t the last change that\u0027s keeping you from merging the libc++ update today? may as well let sadafebrahimi bump googletest to current just like she did google-benchmark this week...",
       "revId": "1dc4fa9e185e8356384d2e19e2887c82d55f5ae0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c429e2b0_05f0bf39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1949106
+      },
+      "writtenOn": "2023-09-29T18:23:16Z",
+      "side": 1,
+      "message": "There is an upgrade CL: https://android-review.git.corp.google.com/c/platform/external/googletest/+/2765314",
+      "parentUuid": "049ff1c3_3422c760",
+      "revId": "1dc4fa9e185e8356384d2e19e2887c82d55f5ae0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
