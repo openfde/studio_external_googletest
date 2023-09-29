@@ -88,6 +88,24 @@
       "parentUuid": "ddc75e78_9e1d0ede",
       "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46db662e_d158593f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2023-09-29T21:06:27Z",
+      "side": 1,
+      "message": "TEST_MAPPING doesn\u0027t appear to support automatic handling of test_per_src (I don\u0027t see it in the docs, anyway), so I can fix it today, but it\u0027s going to be wrong again as soon as gtest upstream adds a new test source (that\u0027s why I\u0027m here today).",
+      "parentUuid": "ddc75e78_9e1d0ede",
+      "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
