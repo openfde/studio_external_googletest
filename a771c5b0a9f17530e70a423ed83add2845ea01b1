@@ -70,6 +70,24 @@
       "parentUuid": "6aeffb7d_35b99d9e",
       "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "364aa54a_98240d6f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-09-29T21:04:29Z",
+      "side": 1,
+      "message": "\u003e Actually there is a TEST_MAPPING, it\u0027s just nearly empty. idk why. cferris is the one that set it up in https://r.android.com/1112067\n\nprobably because that was the one test that hurt him and/or the others weren\u0027t working? (i know i\u0027ve had _multiple_ passes over external/* trying to ensure that every cc_test was in a TEST_MAPPING, so it\u0027s suspicious i never did these. but if you\u0027re saying they\u0027re working...)",
+      "parentUuid": "ddc75e78_9e1d0ede",
+      "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
