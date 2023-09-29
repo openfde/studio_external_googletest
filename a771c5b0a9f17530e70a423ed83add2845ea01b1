@@ -142,6 +142,24 @@
       "parentUuid": "86b57719_6c6e289e",
       "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d9bfb0c_8c6c3d1c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-09-29T23:54:11Z",
+      "side": 1,
+      "message": "hopefully +jdesprez knows the trick to use TEST_MAPPING with `test_per_src`?\n\ni think that explains what cferris was up to too --- the gtest he added was actually from a different project, not using `test_per_src`.\n\nthe other option is to just copy \u0026 paste and delete `test_per_src` if it\u0027s not properly supported. there\u0027s really no point even building tests if they\u0027re not run in CI.",
+      "parentUuid": "5dfdf3b9_601716c3",
+      "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
