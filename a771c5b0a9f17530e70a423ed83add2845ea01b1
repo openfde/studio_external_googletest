@@ -124,6 +124,24 @@
       "parentUuid": "46db662e_d158593f",
       "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5dfdf3b9_601716c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2023-09-29T23:04:47Z",
+      "side": 1,
+      "message": "I think `TEST_MAPPING` may not support `test_for_src` at all. Adding:\n\n```\n{\n  \"name\": \"gtest_tests\"\n}\n```\n\nto the `TEST_MAPPING` doesn\u0027t work, whether or not I add `test_suites: [\"device-tests\"]`.\n\nThis (executable name instead of module name) doesn\u0027t work either:\n\n```\n{\n  \"name\": \"googletest-port-test\"\n}\n```\n\nUsing one of the non `test_per_src` modules works just fine though.\n\n(`atest -p TEST_MAPPING` was how I checked each of those)\n\nSo I think for this to work it\u0027s a FR to endprod, or undoing the `test_per_src` here. The latter is doable but messy in both the `Android.bp` and `TEST_MAPPING`.",
+      "parentUuid": "86b57719_6c6e289e",
+      "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
