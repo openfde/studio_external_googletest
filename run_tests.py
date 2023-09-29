@@ -70,9 +70,6 @@ def main():
 
         logger().debug('Scanning %s for tests', test_dir)
         for test in os.listdir(test_dir):
-            if not test.startswith('gtest') and not test.startswith('gmock'):
-                logger().debug('Skipping %s', test)
-                continue
             num_tests += 1
 
             if args.host:
