@@ -34,6 +34,24 @@
       "parentUuid": "049ff1c3_3422c760",
       "revId": "1dc4fa9e185e8356384d2e19e2887c82d55f5ae0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1978d59_a3615f10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2023-09-29T18:39:44Z",
+      "side": 1,
+      "message": "This change is already included in the above upgrade CL, so I went ahead and submitted it.",
+      "parentUuid": "c429e2b0_05f0bf39",
+      "revId": "1dc4fa9e185e8356384d2e19e2887c82d55f5ae0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
