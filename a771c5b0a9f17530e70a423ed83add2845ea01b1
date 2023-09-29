@@ -16,6 +16,24 @@
       "message": "why does this even exist? shouldn\u0027t we delete this and just add the working tests to TEST_MAPPING instead?",
       "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6aeffb7d_35b99d9e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2023-09-29T20:59:30Z",
+      "side": 1,
+      "message": "Because no one has touched this since before TEST_MAPPING existed.\n\nEven with a TEST_MAPPING, using this would be way faster than atest (this takes a few seconds for the device and is nearly instantaneous for the host, atest takes ages).",
+      "parentUuid": "912cbb35_2480bdd3",
+      "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
