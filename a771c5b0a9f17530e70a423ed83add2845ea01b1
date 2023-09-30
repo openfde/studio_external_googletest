@@ -160,6 +160,24 @@
       "parentUuid": "5dfdf3b9_601716c3",
       "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "620ec3d5_6e07e546",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121894
+      },
+      "writtenOn": "2023-09-30T02:37:09Z",
+      "side": 1,
+      "message": "I am not familiar with test_per_src, a quick code search seems to indicate that it\u0027s not well supported\n(This style of comment: https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:art/libnativebridge/tests/Android.bp;l\u003d131?q\u003dtest_per_src\u0026sq\u003drepo:googleplex-android%2Fplatform%2Fsuperproject%2Fmain%20b:main)\n\nand b/293945424 isn\u0027t very positive either...",
+      "parentUuid": "9d9bfb0c_8c6c3d1c",
+      "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
