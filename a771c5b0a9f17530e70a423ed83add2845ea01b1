@@ -196,6 +196,24 @@
       "parentUuid": "620ec3d5_6e07e546",
       "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a37ff48_e7d49b0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2023-10-02T19:06:24Z",
+      "side": 1,
+      "message": "The comment in ART is probably the same missing feature I\u0027m running into here. iirc it was a pretty widely used idiom when it was implemented in soong, but cs says only 8 projects still use it. I can convert these away from that, since it\u0027s probably less work to convert the existing users than it is to fix the problems.",
+      "parentUuid": "8bf0f7d0_8ab444ec",
+      "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
