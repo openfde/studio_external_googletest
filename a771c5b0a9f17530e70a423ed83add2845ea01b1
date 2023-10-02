@@ -178,6 +178,24 @@
       "parentUuid": "9d9bfb0c_8c6c3d1c",
       "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bf0f7d0_8ab444ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-10-02T19:00:30Z",
+      "side": 1,
+      "message": "ouch... should we delete this \"feature\"? (https://android-review.googlesource.com/c/platform/external/libpcap/+/2769130 removes the libpcap use. jemalloc\u0027s pending removal anyway, linux-kselftest was the person complaining on the bug you just referenced, and that just leaves libnativebridge and this project!)",
+      "parentUuid": "620ec3d5_6e07e546",
+      "revId": "a771c5b0a9f17530e70a423ed83add2845ea01b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
