@@ -562,10 +562,12 @@ int AppropriateResolution(FloatType val) {
   int full = std::numeric_limits<FloatType>::max_digits10;
   if (val < 0) val = -val;
 
-  // Android local change: do not warn about exact float comparison.
+  // Android local change: do not warn about exact float comparison or
+  // implicit conversion increases floating-point precision.
 #ifdef __GNUC__
 #pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wfloat-equal"
+#pragma GCC diagnostic ignored "-Wdouble-promotion"
 #endif
   if (val < 1000000) {
     FloatType mulfor6 = 1e10;
