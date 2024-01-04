@@ -52,6 +52,24 @@
       "parentUuid": "b1a970b2_f836930a",
       "revId": "10c7b11cb88689f40216d9bf79f033b2aa9fb1c6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7645e474_faf7d5a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-01-04T23:46:01Z",
+      "side": 1,
+      "message": "(...this kind of thing is _why_ updates are so hard/take so long.)",
+      "parentUuid": "b63a2467_b1fb3d81",
+      "revId": "10c7b11cb88689f40216d9bf79f033b2aa9fb1c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
