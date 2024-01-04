@@ -16,6 +16,24 @@
       "message": "we should probably try to work off some of the existing local patch debt here before adding any more. please upstream.",
       "revId": "10c7b11cb88689f40216d9bf79f033b2aa9fb1c6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1a970b2_f836930a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2009580
+      },
+      "writtenOn": "2024-01-04T22:55:30Z",
+      "side": 1,
+      "message": "Should this specifically be upstreamed as it\u0027s explicitly called out as an Android local change? Upstreaming the local patch debt here seems like a much larger ask and out outside the scope of such a trivial change. Additionally the last resnap took a few years so even if this were to land upstream we\u0027d still want to land this patch in the interim. wdyt?",
+      "parentUuid": "daa1aa21_1c994eb9",
+      "revId": "10c7b11cb88689f40216d9bf79f033b2aa9fb1c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
