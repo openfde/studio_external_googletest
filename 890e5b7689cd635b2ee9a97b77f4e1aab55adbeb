@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3372117_b3287d18",
+        "filename": "googletest/include/gtest/gtest-printers.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1967131
+      },
+      "writtenOn": "2024-01-23T15:38:05Z",
+      "side": 0,
+      "message": "This comment is no longer needed since this pragma was added to upstream by https://github.com/google/googletest/commit/3b26f7e53bbe287deb57c75c796f17c9a82229a1",
+      "revId": "890e5b7689cd635b2ee9a97b77f4e1aab55adbeb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

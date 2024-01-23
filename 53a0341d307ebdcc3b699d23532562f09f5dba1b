@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6f1706a_ee64bfdd",
+        "filename": "googletest/include/gtest/gtest-printers.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 1967131
+      },
+      "writtenOn": "2024-01-23T15:38:05Z",
+      "side": 1,
+      "message": "All other changes in this file come from https://github.com/google/googletest/commit/563ebf1769af08d448765c31064260e1a16fcced",
+      "revId": "53a0341d307ebdcc3b699d23532562f09f5dba1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
