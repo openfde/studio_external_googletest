@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c0c5c71_f14350f2",
+        "filename": "googlemock/test/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-05-24T01:17:26Z",
+      "side": 0,
+      "message": "Does this test pass in the new env?",
+      "range": {
+        "startLine": 56,
+        "startChar": 11,
+        "endLine": 56,
+        "endChar": 24
+      },
+      "revId": "fc50481c6d6312013473a13e85fe2c63a7cc1786",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "530a4432_c18da7b0",
+        "filename": "googletest/test/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-05-24T01:17:26Z",
+      "side": 0,
+      "message": "I don\u0027t see this in the new set of test, does this need to be there?",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 38
+      },
+      "revId": "fc50481c6d6312013473a13e85fe2c63a7cc1786",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb280bf9_5858ef7c",
+        "filename": "googletest/test/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-05-24T01:17:26Z",
+      "side": 0,
+      "message": "The same with the tests below, they don\u0027t seem to be here any more.",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 37
+      },
+      "revId": "fc50481c6d6312013473a13e85fe2c63a7cc1786",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
