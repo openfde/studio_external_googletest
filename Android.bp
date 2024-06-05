@@ -42,3 +42,10 @@ license {
         "LICENSE",
     ],
 }
+
+cc_library_host_static {
+    name: "libgtest_cmake",
+    cmake_snapshot_supported: true,
+    whole_static_libs: ["libgtest"],
+    defaults: ["libgtest_host_defaults"],
+}
