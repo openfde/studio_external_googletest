@@ -16,6 +16,23 @@
       "message": "What\u0027s this change for?  If this is required by the cmake build but not the platform build, then this is the exact type of problem I was predicting that means the cmake build can never been in platform presubmit or postsubmit testing.",
       "revId": "986ced3d95e846018944617825863f68f0fc89e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a2cdad2_c4e2ce08",
+        "filename": "googletest/include/gtest/internal/custom/gtest.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-17T20:38:58Z",
+      "side": 1,
+      "message": "can you send this as a separate cl? it looks suspicious because it\u0027s in with all this cmake stuff, but i think it\u0027s actually a legit \"we got this wrong\" as described in the commit message.",
+      "revId": "986ced3d95e846018944617825863f68f0fc89e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
