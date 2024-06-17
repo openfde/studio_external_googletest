@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b88492c_43927ec4",
+        "filename": "googletest/include/gtest/internal/custom/gtest.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-06-17T20:36:09Z",
+      "side": 1,
+      "message": "What\u0027s this change for?  If this is required by the cmake build but not the platform build, then this is the exact type of problem I was predicting that means the cmake build can never been in platform presubmit or postsubmit testing.",
+      "revId": "986ced3d95e846018944617825863f68f0fc89e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
