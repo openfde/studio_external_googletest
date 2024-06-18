@@ -33,6 +33,42 @@
       "message": "can you send this as a separate cl? it looks suspicious because it\u0027s in with all this cmake stuff, but i think it\u0027s actually a legit \"we got this wrong\" as described in the commit message.",
       "revId": "986ced3d95e846018944617825863f68f0fc89e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8cf4f40_c65961f4",
+        "filename": "googletest/include/gtest/internal/custom/gtest.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2024-06-18T17:14:01Z",
+      "side": 1,
+      "message": "It\u0027s not required by cmake build, just a warning that popped up while working on cmake thing - since I have this build warning-free, it\u0027s much easier than in Android to spot new ones.",
+      "parentUuid": "6b88492c_43927ec4",
+      "revId": "986ced3d95e846018944617825863f68f0fc89e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47710d29_003b6045",
+        "filename": "googletest/include/gtest/internal/custom/gtest.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2024-06-18T17:14:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1a2cdad2_c4e2ce08",
+      "revId": "986ced3d95e846018944617825863f68f0fc89e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
