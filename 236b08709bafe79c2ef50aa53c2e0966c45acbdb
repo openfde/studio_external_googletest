@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2602d12_99b13a9c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-27T17:23:21Z",
+      "side": 1,
+      "message": "do you have a different bluetooth test that\u0027s using this feature that we can just switch to? longer term we should probably start running the external/googletest tests via TEST_MAPPING themselves (/facepalm) -- in this case googletest-param-test-test looks like the right one -- but if you already have another bluetooth test in presubmit, we can keep the test coverage rather than having to do the two-week round trip of doing postsubmit first for all the \"new\" tests?",
+      "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
