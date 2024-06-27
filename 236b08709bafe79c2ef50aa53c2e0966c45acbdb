@@ -34,6 +34,24 @@
       "parentUuid": "a2602d12_99b13a9c",
       "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33f5a5c0_339a2f40",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-27T17:45:01Z",
+      "side": 1,
+      "message": "we just need any test file that has GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST in it, no? it\u0027s not about whether anyone\u0027s implemented the interface being tested?",
+      "parentUuid": "4540f1a9_dbc5d086",
+      "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
