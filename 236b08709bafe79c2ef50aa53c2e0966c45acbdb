@@ -88,6 +88,24 @@
       "parentUuid": "c76dfec8_22066d75",
       "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f245706_3e7ae9d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884477
+      },
+      "writtenOn": "2024-06-27T18:05:57Z",
+      "side": 1,
+      "message": "are you talking of VtsHalLmpEventTargetTest ? the HAL is a recent addition, I would not be surprised if an instantiation were to be found. I don\u0027t know enough about the test mapping configuration to know on which platform the tests are being run though.",
+      "parentUuid": "98f22d0b_da705bbb",
+      "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
