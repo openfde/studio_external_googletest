@@ -160,6 +160,24 @@
       "parentUuid": "bd76c64f_7478ddc2",
       "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6493b52d_c40c7802",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884477
+      },
+      "writtenOn": "2024-06-27T18:41:23Z",
+      "side": 1,
+      "message": "Removed.\n\nDo you want me to do a follow up to replace the test with something sensible ?",
+      "parentUuid": "81cc516b_44eb0754",
+      "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
