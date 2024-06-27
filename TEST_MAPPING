@@ -4,8 +4,9 @@
       "name": "gtest_isolated_tests"
     },
     {
-      // Confirm GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST behavior
-      "name": "VtsHalBluetoothA2dpV1_0TargetTest"
+      // TODO(b/349829870): Add test to confirm
+      // GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST behavior
+      "name": "VtsHalLmpEventTargetTest",
     },
     {
       // Confirm VTS test can pass
@@ -17,8 +18,9 @@
       "name": "gtest_isolated_tests"
     },
     {
-      // Confirm GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST behavior
-      "name": "VtsHalBluetoothA2dpV1_0TargetTest"
+      // TODO(b/349829870): Add test to confirm
+      // GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST behavior
+      "name": "VtsHalLmpEventTargetTest",
     },
     {
       // Confirm VTS test can pass
