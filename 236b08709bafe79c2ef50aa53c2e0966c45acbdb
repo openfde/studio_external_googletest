@@ -142,6 +142,24 @@
       "parentUuid": "ff68cd66_a25cb09e",
       "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81cc516b_44eb0754",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-27T18:31:49Z",
+      "side": 1,
+      "message": "\u003e My understanding was that it was added somehow to validate the googletest implementation (https://r.android.com/1377902).\n\nbut that\u0027s my point --- \"somehow\" is doing a lot of heavy lifting there. and if you look at the bug, i\u0027d say \"it\u0027s not actually doing anything useful\". it\u0027s a classic case of fighting the last war; what we really need is a test in presubmit for the _next_ restriction that\u0027s going to be added, but we don\u0027t know what that is, obviously.\n\n\u003e But yeah I agree this should not belong in the TEST_MAPPING and I am all too happy to remove it entirely if you want.\n\nyeah, i don\u0027t think this is helping anyone.\n\n(we should probably be running the gtest self-tests, but that\u0027s an orthogonal sad story and not a regression.)",
+      "parentUuid": "bd76c64f_7478ddc2",
+      "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
