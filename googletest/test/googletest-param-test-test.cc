@@ -1127,7 +1127,6 @@ namespace works_here {
 // Never used not instantiated, this should work.
 class NotUsedTest : public testing::TestWithParam<int> {};
 
-///////
 // Never used not instantiated, this should work.
 template <typename T>
 class NotUsedTypeTest : public testing::Test {};
@@ -1135,21 +1134,27 @@ TYPED_TEST_SUITE_P(NotUsedTypeTest);
 
 // Used but not instantiated, this would fail. but...
 class NotInstantiatedTest : public testing::TestWithParam<int> {};
-// ... we mark is as allowed.
+TEST_P(NotInstantiatedTest, Used) {}
+// ... we mark it as allowed.
 GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST(NotInstantiatedTest);
 
-TEST_P(NotInstantiatedTest, Used) {}
-
 using OtherName = NotInstantiatedTest;
-GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST(OtherName);
 TEST_P(OtherName, Used) {}
+GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST(OtherName);
 
 // Used but not instantiated, this would fail. but...
 template <typename T>
 class NotInstantiatedTypeTest : public testing::Test {};
 TYPED_TEST_SUITE_P(NotInstantiatedTypeTest);
-// ... we mark is as allowed.
+// ... we mark it as allowed.
 GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST(NotInstantiatedTypeTest);
+
+// Instantiated with an empty param parameter list, this would fail. but...
+class OtherNotInstantiatedTest : public testing::TestWithParam<int> {};
+TEST_P(OtherNotInstantiatedTest, Used) {}
+INSTANTIATE_TEST_SUITE_P(OtherNotInstantiatedTests, OtherNotInstantiatedTest, ::testing::Values());
+// ... we mark it as allowed.
+GTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST(OtherNotInstantiatedTest);
 
 TYPED_TEST_P(NotInstantiatedTypeTest, Used) {}
 REGISTER_TYPED_TEST_SUITE_P(NotInstantiatedTypeTest, Used);
