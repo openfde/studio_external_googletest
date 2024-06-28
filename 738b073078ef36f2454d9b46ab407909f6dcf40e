@@ -88,6 +88,24 @@
       "parentUuid": "75b7ed32_63dadc7b",
       "revId": "738b073078ef36f2454d9b46ab407909f6dcf40e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24184cfa_4773c910",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-28T19:48:57Z",
+      "side": 1,
+      "message": "\u003e Ah all that confusion because I thought cc_test were included by default in the pre-submit test mapping :facepalm:\n\ncongratulations --- when i\u0027m benevolent dictator, you just qualified yourself to be my minister of engprod :-)\n\n(because, yes, this has annoyed me since at least 2011, if not earlier!)",
+      "parentUuid": "f5f929bb_4ba408bd",
+      "revId": "738b073078ef36f2454d9b46ab407909f6dcf40e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
