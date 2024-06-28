@@ -34,6 +34,24 @@
       "parentUuid": "5163f362_54ad547d",
       "revId": "738b073078ef36f2454d9b46ab407909f6dcf40e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b939f65_41a6f836",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-28T18:58:55Z",
+      "side": 1,
+      "message": "no --- i think it\u0027s just that no-one\u0027s put them in TEST_MAPPING? (but i don\u0027t know why not!) i think the `gtest: false` just means \"don\u0027t include the default gtest main() function\" ... but then the .bp file explicitly includes the source file that has the default gtest main() function as part of the test sources?!\n\n+ccross +danalbert might recall how we ended up like this?",
+      "parentUuid": "92748a84_04617f16",
+      "revId": "738b073078ef36f2454d9b46ab407909f6dcf40e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
