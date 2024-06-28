@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5163f362_54ad547d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-28T17:49:13Z",
+      "side": 1,
+      "message": "doesn\u0027t upstream already have tests for this? https://source.corp.google.com/search?q\u003dGTEST_ALLOW_UNINSTANTIATED_PARAMETERIZED_TEST%20file:googletest%20file:test.c\u0026sq\u003drepo:android%2Fplatform%2Fsuperproject%2Fmain%20b:main%20-file:prebuilts%2Fvndk%2F%20-file:prebuilts%2Fruntime%2F\n\n(unless i\u0027m missing something, i really think the problem is just that we\u0027re not building+running the existing googletest selftests.)",
+      "revId": "738b073078ef36f2454d9b46ab407909f6dcf40e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
