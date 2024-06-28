@@ -178,6 +178,24 @@
       "parentUuid": "81cc516b_44eb0754",
       "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab86faed_5e2c49f3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-28T12:35:38Z",
+      "side": 1,
+      "message": "define \"sensible\" ... like i said, we should definitely get the gtest self-tests in here, but that\u0027s hard enough that both danalbert and ccross have unfinished partial solutions lying around. (but they were both going for \"perfect\" solutions, whereas maybe it\u0027s time to admit that that particular bus isn\u0027t going to arrive anytime soon and start doing what we can easily do instead of keep dreaming about what we\u0027d like to have!)\n\n(that is: \"i think this is fine, unless you have a clearly-defensible example of a test we ought to be running here\".)",
+      "parentUuid": "6493b52d_c40c7802",
+      "revId": "236b08709bafe79c2ef50aa53c2e0966c45acbdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
