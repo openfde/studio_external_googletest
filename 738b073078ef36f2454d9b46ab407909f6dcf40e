@@ -52,6 +52,24 @@
       "parentUuid": "92748a84_04617f16",
       "revId": "738b073078ef36f2454d9b46ab407909f6dcf40e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75b7ed32_63dadc7b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884477
+      },
+      "writtenOn": "2024-06-28T19:05:16Z",
+      "side": 1,
+      "message": "Ah all that confusion because I thought cc_test were included by default in the pre-submit test mapping :facepalm:\n\nOk then, I can make a different change to run googletest tests (postsubmit first), and move this one to g3 ifever you think it is useful.",
+      "parentUuid": "8b939f65_41a6f836",
+      "revId": "738b073078ef36f2454d9b46ab407909f6dcf40e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
