@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4fe9cae_464c4bad",
+        "filename": "googlemock/test/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-07-09T21:39:48Z",
+      "side": 0,
+      "message": "It\u0027s not matched by the `gmock-*.cc` glob (matching build.BAZEL), it\u0027s not being tested.  `gmock_test.cc` below also doesn\u0027t match the glob, but it has its own target.",
+      "parentUuid": "6c0c5c71_f14350f2",
+      "range": {
+        "startLine": 56,
+        "startChar": 11,
+        "endLine": 56,
+        "endChar": 24
+      },
+      "revId": "fc50481c6d6312013473a13e85fe2c63a7cc1786",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "530a4432_c18da7b0",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c0a7b51_47149bff",
+        "filename": "googletest/test/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-07-09T21:39:48Z",
+      "side": 0,
+      "message": "This will be matched by the `googletest-*.cc` glob.",
+      "parentUuid": "530a4432_c18da7b0",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 38
+      },
+      "revId": "fc50481c6d6312013473a13e85fe2c63a7cc1786",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fb280bf9_5858ef7c",
@@ -60,6 +108,30 @@
       "writtenOn": "2024-05-24T01:17:26Z",
       "side": 0,
       "message": "The same with the tests below, they don\u0027t seem to be here any more.",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 37
+      },
+      "revId": "fc50481c6d6312013473a13e85fe2c63a7cc1786",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a269a79e_8fc289c3",
+        "filename": "googletest/test/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-07-09T21:39:48Z",
+      "side": 0,
+      "message": "Some of these are matched by the `gtest-*.cc` and `googletest-*.cc` globs.  The `gtest_*` ones are not, except for a few that have separate targets below (`gtest_pred_impl_unitttest` and `gtest_unittest`).  This all matches the contents of the `build.BAZEL` file, although those do have targets in the internal BUILD file, so maybe that\u0027s just an oversight in the open source export?  I\u0027ll add the missing ones back.",
+      "parentUuid": "fb280bf9_5858ef7c",
       "range": {
         "startLine": 69,
         "startChar": 0,
