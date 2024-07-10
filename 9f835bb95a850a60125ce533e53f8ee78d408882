@@ -16,6 +16,24 @@
       "message": "It looks fine to me but there are some lint errors and other errors that might need to be addressed.",
       "revId": "9f835bb95a850a60125ce533e53f8ee78d408882",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e861e762_45c074b2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-07-10T20:34:09Z",
+      "side": 1,
+      "message": "The build error should be fixed by ag/28239246.  The lint error is due to the Android.bp file missing a `package {` block at the top (go/new-android-ownership-model#adding-ownership-rules), I was going to bypass the lint error since it\u0027s a preexisting issue and this is just rearranging the tests.",
+      "parentUuid": "80a22afd_ad05a4ce",
+      "revId": "9f835bb95a850a60125ce533e53f8ee78d408882",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
