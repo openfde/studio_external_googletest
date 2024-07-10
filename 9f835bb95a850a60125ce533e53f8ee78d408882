@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80a22afd_ad05a4ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-07-10T20:30:38Z",
+      "side": 1,
+      "message": "It looks fine to me but there are some lint errors and other errors that might need to be addressed.",
+      "revId": "9f835bb95a850a60125ce533e53f8ee78d408882",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
