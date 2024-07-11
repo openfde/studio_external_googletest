@@ -52,6 +52,23 @@
       "parentUuid": "e861e762_45c074b2",
       "revId": "9f835bb95a850a60125ce533e53f8ee78d408882",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3fd1f08_e027b7d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-07-11T20:32:15Z",
+      "side": 1,
+      "message": "Bypassing lint since this is just refactoring existing tests.",
+      "revId": "9f835bb95a850a60125ce533e53f8ee78d408882",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
