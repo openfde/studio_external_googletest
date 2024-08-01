@@ -115,8 +115,11 @@ TEST(OutputFileHelpersTest, GetCurrentExecutableName) {
       strcasecmp("gtest_dll_test", exe_str.c_str()) == 0;
 #elif defined(GTEST_OS_FUCHSIA)
   const bool success = exe_str == "app";
+#elif defined(__EMSCRIPTEN__)
+  const bool success = exe_str == "patched_googletest-options-test.js";
 #else
   const bool success =
+<<<<<<< HEAD   (5fcfa3 Merge "Add googletest unit tests to the TEST_MAPPING" into m)
       exe_str == "googletest-options-test" ||
       exe_str == "gtest_all_test" ||
       exe_str == "lt-gtest_all_test" ||
@@ -126,6 +129,12 @@ TEST(OutputFileHelpersTest, GetCurrentExecutableName) {
 #endif
       ;
 #endif  // GTEST_OS_WINDOWS
+=======
+      exe_str == "googletest-options-test" || exe_str == "gtest_all_test" ||
+      exe_str == "lt-gtest_all_test" || exe_str == "gtest_dll_test";
+#endif  // platform ifdefs
+
+>>>>>>> BRANCH (ff233b Update main to point to 1.15.2 patch release)
   if (!success) FAIL() << "GetCurrentExecutableName() returns " << exe_str;
 }
 
