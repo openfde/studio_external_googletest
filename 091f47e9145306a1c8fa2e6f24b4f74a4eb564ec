@@ -16,6 +16,24 @@
       "message": "any idea why we had the conflict here? is this file now 100% match with upstream?",
       "revId": "091f47e9145306a1c8fa2e6f24b4f74a4eb564ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcc06618_093b03f5",
+        "filename": "googletest/test/googletest-options-test.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1949106
+      },
+      "writtenOn": "2024-08-01T17:40:19Z",
+      "side": 0,
+      "message": "Previous local patches wrote one `||` statement per line but upstream has two `||` statements per line. So lines 122 and 123 are identical to upstream now. The only difference with upstream are lines 124 to 126 with `ifdef __ANDROID__`.",
+      "parentUuid": "834f0de4_979efc86",
+      "revId": "091f47e9145306a1c8fa2e6f24b4f74a4eb564ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
