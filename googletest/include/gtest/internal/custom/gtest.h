@@ -38,6 +38,21 @@
 # define GTEST_CUSTOM_TEMPDIR_FUNCTION_ GetAndroidTempDir
 # include <unistd.h>
 static inline std::string GetAndroidTempDir() {
+  // for portability, try the same env variables that gtest tries without
+  // a custom function
+  //
+  // Note: b/270535879 - to get death test to return strings, you also need to set:
+  //   android::base::InitLogging(argv, android::base::StderrLogger);
+  //
+  // recommended is:
+  //   setenv("TEST_TMPDIR", <get context>.getCacheDir().getPath())
+  for (const char* env : { "TEST_TMPDIR", "TMDIR" }) {
+      const char* path = getenv(env);
+      if (path == nullptr) continue;
+      if (*path == '\0') continue;
+      return path;
+  }
+
   // Android doesn't have /tmp, and /sdcard is no longer accessible from
   // an app context starting from Android O. On Android, /data/local/tmp
   // is usually used as the temporary directory, so try that first...
