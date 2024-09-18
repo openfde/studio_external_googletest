@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "36ad9836_3c295216",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-09-18T19:23:49Z",
+      "side": 1,
+      "message": "This won\u0027t fix older devices, but that was a pre-existing condition anyway, so meh. That probably needs an upstream change to accommodate.",
+      "revId": "60ba42fbd8acfdf02746f3e92046cb8a8c2d4ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "adf41f18_b3b8ec07",
@@ -37,6 +54,24 @@
       "writtenOn": "2024-09-18T14:12:32Z",
       "side": 1,
       "message": "i think this probably answers your \"i\u0027m not sure why we even do this\" ... i think this just predates the point at which we started to set TMPDIR (to match java.io.tmpdir) in the zygote?\n\ni wonder if we can just delete all this now instead?\n\nlooking at the built-in alternative, it looks like it\u0027s basically the same except it\u0027ll default to `/` rather than `.` --- but we shouldn\u0027t ever get to that now? you should always have a usable $TMPDIR anyway, right? (either in an app context or from `adb shell`.)\n```\nstd::string TempDir() {\n#if defined(GTEST_CUSTOM_TEMPDIR_FUNCTION_)\n  return GTEST_CUSTOM_TEMPDIR_FUNCTION_();\n#elif defined(GTEST_OS_WINDOWS) || defined(GTEST_OS_WINDOWS_MOBILE)\n  return GetDirFromEnv({\"TEST_TMPDIR\", \"TEMP\"}, \"\\\\temp\\\\\", \u0027\\\\\u0027);\n#elif defined(GTEST_OS_LINUX_ANDROID)\n  return GetDirFromEnv({\"TEST_TMPDIR\", \"TMPDIR\"}, \"/data/local/tmp/\", \u0027/\u0027);\n#else\n  return GetDirFromEnv({\"TEST_TMPDIR\", \"TMPDIR\"}, \"/tmp/\", \u0027/\u0027);\n#endif\n}\n```\nif you fix the typo (that\u0027s probably the reason why the other change needs to set $TEST_TMPDIR, which shouldn\u0027t be necessary), i think this is strictly less bad than what we have today, but we should have a bug so _someone_ tries to just remove this completely. (upstream is pretty responsive to patches if we do need `.` instead of `/`.)",
+      "revId": "60ba42fbd8acfdf02746f3e92046cb8a8c2d4ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc87eb56_b633c77f",
+        "filename": "googletest/include/gtest/internal/custom/gtest.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-09-18T19:23:49Z",
+      "side": 1,
+      "message": "+1, I\u0027m pretty sure we can delete this. https://github.com/google/googletest/blob/6dae7eb4a5c3a169f3e298392bff4680224aa94a/googletest/src/gtest.cc#L6910",
+      "parentUuid": "321f167d_e28aa7a2",
       "revId": "60ba42fbd8acfdf02746f3e92046cb8a8c2d4ef7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
